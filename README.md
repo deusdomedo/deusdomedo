@@ -21,7 +21,7 @@
     <td width="60%" valign="top">
       <h3><b>⚪️ Quem Sou Eu?</b></h3>
       <p>
-        Hacker since 2013. Me chamo <b>Melo</b>, tenho 24 anos e vivo entre a Programação e a Cibersegurança. Sou criador do canal <a href="https://neverland.lat"><b>@deusdomedo_</b></a>, focado em investigar crimes digitais.
+        Hacker since 2013. Me chamo <b>Melo</b>, vivo entre a Programação e a Cibersegurança. Sou criador do canal <a href="https://neverland.lat"><b>@deusdomedo_</b></a>, focado em investigar crimes digitais.
       </p>
       <p>
         Experiência em <b>Desenvolvimento Fullstack (React, Node.js, Python).</b> Especialista em <b>OSINT, Investigação Digital, CyberSegurança.</b> Fundador do grupo de Investigação Cibernética <b>Neverland</b> <a href="https://neverland.lat">neverland.lat</a>.
