@@ -48,7 +48,7 @@ Aqui estão alguns dos experimentos e ferramentas que desenvolvi:
 
 | Projeto | Descrição | Techs |
 | :--- | :--- | :--- |
-| **🔍 Social ID Finder** | Extensão de navegador que exibe ID do perfil em +5 redes sociais (Insta, Tiktok, Bluesky, Reddit, Github, Steam). Essencial em Investigações Digitais. | `JavaScript` `Chrome Extensions` |
+| **🔍 [Social ID Finder](https://addons.mozilla.org/pt-BR/firefox/addon/social-id-finder/)** | Extensão publicada no Firefox Add-ons que exibe o ID do perfil em +5 redes sociais (Insta, TikTok, Bluesky, Reddit, GitHub, Steam). Essencial em Investigações Digitais. | `JavaScript` `Browser Extensions` `Firefox / Chrome` |
 | **🕵️ EvaOSINT** | Ferramenta de OSINT com scraping em +50 redes sociais, consulta de carteiras cripto e CNPJ, além de gerador de chat falso de redes sociais famosas para engenharia social investigativa. | `JavaScript` `React` `HTML5` |
 | **🗺️ Nevermap** | Mapa mental em canvas infinito com câmera própria e diversos efeitos visuais. | `Next.js` |
 | **🤖 Akane** | Bot de IA que simula comportamento humano e conversa usando sua própria conta do Discord. | `Node.js` `IA FREE API` |
